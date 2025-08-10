@@ -1,23 +1,50 @@
 import DashboardLayout from "@/components/DashboardLayout";
+import {
+  TopBar,
+  TopBarRow,
+  TopBarTitle,
+  TopBarActions,
+  SearchBox,
+  SearchInput,
+  WelcomeSection,
+  WelcomeTitle,
+  WelcomeSubtitle
+} from "@/components/DashboardStyles";
+import { FaBell, FaSignOutAlt, FaSearch } from "react-icons/fa";
+import { FiUser } from "react-icons/fi";
 
 function Accueil() {
-  return <div>Bienvenue sur le tableau de bord !</div>;
+  return (
+    <div>
+      <TopBar>
+        <TopBarRow>
+          <TopBarTitle>Dashboard</TopBarTitle>
+          <TopBarActions>
+            <SearchBox>
+              <FaSearch color="#bbb" size={14} />
+              <SearchInput placeholder="Recherche" />
+            </SearchBox>
+            <FaBell color="#23272f" size={18} style={{ cursor: 'pointer' }} />
+            <FiUser color="#f7b32b" size={22} style={{ borderRadius: '50%', background: '#f7f7f7', padding: 2 }} />
+            <FaSignOutAlt color="#27ae60" size={20} style={{ cursor: 'pointer' }} />
+          </TopBarActions>
+        </TopBarRow>
+      </TopBar>
+      <WelcomeSection>
+        <WelcomeTitle>Bienvenue sur RED Product</WelcomeTitle>
+        <WelcomeSubtitle>Lorem ipsum dolor sit amet consectetur</WelcomeSubtitle>
+      </WelcomeSection>
+    </div>
+  );
 }
-function Utilisateurs() {
-  return <div>Gestion des utilisateurs</div>;
-}
-function Reservations() {
-  return <div>Gestion des réservations</div>;
-}
-function Chambres() {
-  return <div>Gestion des chambres</div>;
+
+function ListeHotels() {
+  return <div>Liste des Hôtels</div>;
 }
 
 const contentMap = {
-  accueil: <Accueil />,
-  utilisateurs: <Utilisateurs />,
-  reservations: <Reservations />,
-  chambres: <Chambres />,
+  dashboard: <Accueil />,
+  liste_hotels: <ListeHotels />
 };
 
 export default function DashboardPage() {

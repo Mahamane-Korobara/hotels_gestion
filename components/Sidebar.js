@@ -4,9 +4,9 @@ import {
 } from "@/components/DashboardStyles";
 
 
-export default function Sidebar({ items, onSelect, selected }) {
+export default function Sidebar({ items, onSelect, selected, isOpen }) {
   return (
-    <SidebarContainer>
+    <SidebarContainer isOpen={isOpen}>
       {items.map((item) => (
         <SidebarItem
           key={item.key}

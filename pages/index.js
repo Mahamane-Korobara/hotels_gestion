@@ -11,6 +11,7 @@ import {
   Checkbox,
   SubmitButton,
   Text,
+  FooterDiv,
   Link,
 } from "@/components/FormStyles";
 
@@ -24,25 +25,25 @@ export default function Home() {
       </Header>
       <Card>
 
-        <Title>Inscrivez-vous en tant que Admin</Title>
+        <Title>Connectez-vous en tant que Admin</Title>
 
         <Formulaire>
-          <Input type="text" placeholder="Nom" />
           <Input type="email" placeholder="E-mail" />
           <Input type="password" placeholder="Mot de passe" />
 
           <CheckboxContainer>
             <Checkbox type="checkbox" />
-            Accepter les termes et la politique
+            Gardez-moi connecté
           </CheckboxContainer>
 
-          <SubmitButton type="submit">S'inscrire</SubmitButton>
+          <SubmitButton type="submit">Se connecter</SubmitButton>
         </Formulaire>
       </Card>
 
-      <Text>
-        Vous avez déjà un compte ? <Link href="#">Se connecter</Link>
-      </Text>
+      <FooterDiv>
+          <Text><Link href="#">Mot de passe oublié ?</Link></Text>
+          <Text>Vous n'avez pas de compte ? <Link href="#">S'inscrire</Link></Text>
+      </FooterDiv>
     </Page>
   );
 }
