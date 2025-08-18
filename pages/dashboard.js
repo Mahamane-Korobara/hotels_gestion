@@ -167,7 +167,7 @@ function Accueil() {
       </TopBar>
       <WelcomeSection>
         <WelcomeTitle>Bienvenue sur RED Product</WelcomeTitle>
-        <WelcomeSubtitle>Lorem ipsum dolor sit amet consectetur</WelcomeSubtitle>
+        <WelcomeSubtitle>Votre meilleure expérience hôtelière commence ici</WelcomeSubtitle>
       </WelcomeSection>
 
       <DashboardStats />
