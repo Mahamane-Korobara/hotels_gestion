@@ -22,7 +22,7 @@ export default function Home() {
       <Card>
 
         <Title>Mot de passe oublié ?</Title>
-        <Text style={{ color: "black", display: "flex-start", fontSize: "0.8rem" }}>Entrez votre adresse e-mail ci-dessous et nous vous envoyons des instructions sur la façon de modifier votre mot de passe.</Text>
+        <Text style={{ color: "black", display: "flex-start", fontSize: "0.8rem" }}> Entrez votre adresse e-mail ci-dessous et nous vous envoyons des instructions sur la fa&ccedil;on de modifier votre mot de passe.</Text>
 
         <Formulaire>
           <Input type="email" placeholder="votre e-mail" />

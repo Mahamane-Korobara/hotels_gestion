@@ -35,7 +35,7 @@ export default function Home() {
             Accepter les termes et la politique
           </CheckboxContainer>
 
-          <SubmitButton type="submit">S'inscrire</SubmitButton>
+          <SubmitButton type="submit">S&apos;inscrire</SubmitButton>
         </Formulaire>
       </Card>
 

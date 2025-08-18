@@ -41,7 +41,7 @@ export default function Home() {
 
       <FooterDiv>
           <Text><Link href="/modif_mot_de_passe">Mot de passe oublié ?</Link></Text>
-          <Text>Vous n'avez pas de compte ? <Link href="/inscription">S'inscrire</Link></Text>
+          <Text>Vous n&apos;avez pas de compte ? <Link href="/inscription">S&apos;inscrire</Link></Text>
       </FooterDiv>
     </Page>
   );
