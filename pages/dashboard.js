@@ -216,7 +216,7 @@ function ListeHotels() {
             <form>
               <TwoInput>
                 <FormGroup>
-                  <label>Nom de l'hôtel</label>
+                  <label>Nom de l&apos;hôtel</label>
                   <input type="text" placeholder="CAP Marniane" />
                 </FormGroup>
                 
