@@ -1,5 +1,4 @@
 import Image from 'next/image';
-import logo from '/public/logo.png';
 import {
   Page,
   Card,
@@ -20,7 +19,7 @@ export default function Home() {
   return (
     <Page>
       <Header>
-        <Image src={logo} alt="Logo" width={20} height={20} />
+        <Image src="/images/logo.png" alt="Logo" width={20} height={20} />
         RED PRODUCT
       </Header>
       <Card>
@@ -41,8 +40,8 @@ export default function Home() {
       </Card>
 
       <FooterDiv>
-          <Text><Link href="#">Mot de passe oublié ?</Link></Text>
-          <Text>Vous n'avez pas de compte ? <Link href="#">S'inscrire</Link></Text>
+          <Text><Link href="/modif_mot_de_passe">Mot de passe oublié ?</Link></Text>
+          <Text>Vous n'avez pas de compte ? <Link href="/inscription">S'inscrire</Link></Text>
       </FooterDiv>
     </Page>
   );

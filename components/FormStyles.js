@@ -1,5 +1,5 @@
 import styled from "styled-components";
-
+import NextLink from "next/link";
 
 // Conteneur global centré
 export const Page = styled.div`
@@ -107,7 +107,7 @@ export const Text = styled.p`
 `;
 
 
-export const Link = styled.a`
+export const Link = styled(NextLink)`
   color: #f7b32b;
   text-decoration: none;
   cursor: pointer;

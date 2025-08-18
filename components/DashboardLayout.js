@@ -9,8 +9,8 @@ import {
 import { FaBars, FaTimes } from "react-icons/fa";
 
 const items = [
-  { key: "dashboard", label: "Dashboard" },
-  { key: "liste_hotels", label: "Liste des Hôtels" }
+  { key: "dashboard", label: "Dashboard", icon: "/images/dashboard.png" },
+  { key: "liste_hotels", label: "Liste des Hôtels", icon: "/images/control.png" },
 ];
 
 export default function DashboardLayout({ children, renderContent }) {

@@ -1,5 +1,4 @@
 import Image from 'next/image';
-import logo from '/public/logo.png';
 import {
   Page,
   Card,
@@ -19,7 +18,7 @@ export default function Home() {
   return (
     <Page>
       <Header>
-        <Image src={logo} alt="Logo" width={20} height={20} />
+        <Image src="/images/logo.png" alt="Logo" width={20} height={20} />
         RED PRODUCT
       </Header>
       <Card>
@@ -41,7 +40,7 @@ export default function Home() {
       </Card>
 
       <Text>
-        Vous avez déjà un compte ? <Link href="#">Se connecter</Link>
+        Vous avez déjà un compte ? <Link href="/">Se connecter</Link>
       </Text>
     </Page>
   );
